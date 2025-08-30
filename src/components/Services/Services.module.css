@@ -1,0 +1,43 @@
+.Sevices_cards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+
+.Sevices_cards .Sevice_cards{
+    padding: 30px 25px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background-color: rgba(131, 131, 131, 0.1);
+    transition: .7s;
+}
+.Sevice_cards{
+    background-image: url(./../../assets/bgdabt.jpg);
+    z-index: 1;
+}
+
+.Sevices_cards .Sevice_cards:hover{
+    border-color: #452205;
+}
+
+.Sevices_cards .Sevice_cards i{
+    font-size: 35px;
+    color: #df8033;
+    margin-bottom: 5px;
+}
+
+.Sevices_cards .Sevice_cards h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.Sevices_cards .Sevice_cards p{
+    font-size: 12px;
+    margin-top: 3px;
+    font-family: 'poppins';
+    color:#452205  ;
+}
+
